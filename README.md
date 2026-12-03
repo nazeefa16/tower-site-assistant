@@ -3,6 +3,9 @@
 A read-only LangChain agent (Gemini) that answers field-engineer questions from reference manuals,
 panel images and historical incident records. **All data is fictional training data.**
 
+**Live app:** https://tower-site-assistant-o4nkyuwzvsak889ol3xiw2.streamlit.app/
+**Source code:** https://github.com/nazeefa16/tower-site-assistant
+
 ## Files
 
 | File | Purpose |
