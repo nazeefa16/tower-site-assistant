@@ -1,0 +1,29 @@
+test_id,system,relevance_set,retrieved_sections,relevant,P@K,R@K,MRR,wrong_model@K
+T01,basic,supplied,EM-02 EM-05 TG-02 EM-03 TG-03,EM-02,0.2,1.0,1.0,0.2
+T01,basic,extended,EM-02 EM-05 TG-02 EM-03 TG-03,EM-02,0.2,1.0,1.0,0.2
+T01,advanced,supplied,TG-02 EM-02 EM-04 EM-03,EM-02,0.2,1.0,0.5,0.0
+T01,advanced,extended,TG-02 EM-02 EM-04 EM-03,EM-02,0.2,1.0,0.5,0.0
+T02,basic,supplied,EM-05 EM-02 TG-04 EM-03,EM-05,0.2,1.0,1.0,0.5
+T02,basic,extended,EM-05 EM-02 TG-04 EM-03,EM-05 TG-04,0.4,1.0,1.0,0.5
+T02,advanced,supplied,TG-04 EM-05 EM-06,EM-05,0.2,1.0,0.5,0.0
+T02,advanced,extended,TG-04 EM-05 EM-06,EM-05 TG-04,0.4,1.0,1.0,0.0
+T05,basic,supplied,EM-02 TG-02 EM-05 TG-04,EM-02 TG-02 SOP-04,0.4,0.667,1.0,0.5
+T05,basic,extended,EM-02 TG-02 EM-05 TG-04,EM-02 TG-02 SOP-04 SOP-06 TG-06,0.4,0.4,1.0,0.5
+T05,advanced,supplied,TG-02 EM-02 EM-04 EM-03,EM-02 TG-02 SOP-04,0.4,0.667,1.0,0.0
+T05,advanced,extended,TG-02 EM-02 EM-04 EM-03,EM-02 TG-02 SOP-04 SOP-06 TG-06,0.4,0.4,1.0,0.0
+T07,basic,supplied,EM-03 EM-02 TG-03 EM-04,EM-03 TG-03,0.4,1.0,1.0,0.0
+T07,basic,extended,EM-03 EM-02 TG-03 EM-04,EM-03 TG-03,0.4,1.0,1.0,0.0
+T07,advanced,supplied,EM-01 TG-03 TG-01 EM-03 SOP-06,EM-03 TG-03,0.4,1.0,0.5,0.0
+T07,advanced,extended,EM-01 TG-03 TG-01 EM-03 SOP-06,EM-03 TG-03,0.4,1.0,0.5,0.0
+T08,basic,supplied,TG-05 EM-07 TG-04,EM-07 TG-05 SOP-06,0.4,0.667,1.0,0.333
+T08,basic,extended,TG-05 EM-07 TG-04,EM-07 TG-05 SOP-06 TG-06,0.4,0.5,1.0,0.333
+T08,advanced,supplied,TG-05 EM-07 SOP-06 SOP-04,EM-07 TG-05 SOP-06,0.6,1.0,1.0,0.0
+T08,advanced,extended,TG-05 EM-07 SOP-06 SOP-04,EM-07 TG-05 SOP-06 TG-06,0.6,0.75,1.0,0.0
+T09,basic,supplied,SOP-05 TG-01 EM-04 SOP-09 EM-03,SOP-05,0.2,1.0,1.0,0.0
+T09,basic,extended,SOP-05 TG-01 EM-04 SOP-09 EM-03,SOP-05 TG-02 SOP-01,0.2,0.333,1.0,0.0
+T09,advanced,supplied,SOP-05 EM-03 TG-01 SOP-06,SOP-05,0.2,1.0,1.0,0.0
+T09,advanced,extended,SOP-05 EM-03 TG-01 SOP-06,SOP-05 TG-02 SOP-01,0.2,0.333,1.0,0.0
+T10,basic,supplied,EM-02 TG-04 EM-05 TG-02,SOP-08 EM-09,0.0,0.0,0.0,0.5
+T10,basic,extended,EM-02 TG-04 EM-05 TG-02,SOP-08 EM-09 EM-02,0.2,0.333,1.0,0.5
+T10,advanced,supplied,EM-04 EM-02 SOP-04 EM-08,SOP-08 EM-09,0.0,0.0,0.0,0.0
+T10,advanced,extended,EM-04 EM-02 SOP-04 EM-08,SOP-08 EM-09 EM-02,0.2,0.333,0.5,0.0
